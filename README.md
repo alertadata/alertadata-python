@@ -1,33 +1,90 @@
 # alertadata
 
-Tiny, dependency-free Python client for [Alertadata](https://alertadata.com/?ref=pypi): daily-refreshed public tenders, building permits, job postings, company registries and official economic calendars.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alertadata/alertadata-python/blob/main/examples/explorar_licitaciones.ipynb)
+[![PyPI version](https://img.shields.io/pypi/v/alertadata.svg)](https://pypi.org/project/alertadata/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-## Install
+Official zero-dependency Python client for **[Alertadata](https://alertadata.com)** — daily-refreshed public tenders, building permits, job postings, and company registries.
 
-    pip install alertadata
+- **Zero external dependencies**: pure Python standard library (`urllib`, `csv`, `json`, `dataclasses`), compatible with Python 3.9+.
+- **Clean data**: empty fields and placeholder values are stripped automatically.
+- **Interactive notebook**: explore live tenders in 1 click in [Google Colab](https://colab.research.google.com/github/alertadata/alertadata-python/blob/main/examples/explorar_licitaciones.ipynb).
 
-## Usage
+## Installation
 
-~~~python
+From PyPI:
+
+```bash
+pip install alertadata
+```
+
+Latest version directly from GitHub:
+
+```bash
+pip install git+https://github.com/alertadata/alertadata-python.git
+```
+
+## Quick start
+
+```python
 import alertadata
-print(alertadata.summary())                          # active records per category
-rows = alertadata.sample(country="Spain", limit=20)  # clean live sample, no empty fields
-alertadata.export_csv(rows, "spain_sample.csv")
-~~~
 
-Command line:
+# Daily active record counts across categories
+print(alertadata.summary())
 
-    alertadata summary
-    alertadata sample --country Spain --kind tender --limit 10 --csv out.csv
+# Download and filter live sample records
+rows = alertadata.fetch_records(kind="tender", country="Spain", limit=20)
 
-kind is "tender" or "permit"; country accepts a country name (English or Spanish) or ISO code; query searches title, place, organisation and source.
+# Search by keyword and minimum budget
+results = alertadata.search("obra", min_amount=1000, limit=10)
 
-## Get the full data
+# Counts by country and sector
+print(alertadata.countries(rows))
+print(alertadata.sectors(rows))
 
-- Catalog: https://alertadata.com/catalog?ref=pypi
-- Free search: https://alertadata.com/?ref=pypi
-- One-click Google Colab notebook: https://colab.research.google.com/github/alertadata/alertadata-mcp/blob/main/notebooks/alertadata_public_tenders_permits_quickstart.ipynb
-- Spain & Portugal tenders + BORME pack (USD 9.90): https://alertadata.gumroad.com/l/espana-portugal-licitaciones-borme?ref=pypi
-- Data packs (50% launch discount): https://alertadata.gumroad.com/l/ijcciz/LAUNCH50?ref=pypi · https://alertadata.gumroad.com/l/grukcz/LAUNCH50?ref=pypi · https://alertadata.gumroad.com/l/sequc/LAUNCH50?ref=pypi
+# Export clean CSV (only populated columns)
+alertadata.export_csv(rows, "spain_tenders.csv")
+```
 
-Support: soporte@alertadata.com · MIT licensed.
+### Command-line interface
+
+```bash
+alertadata summary
+alertadata countries
+alertadata sectors
+alertadata sample --kind tender --country Spain --limit 10 --csv out.csv
+```
+
+## Links
+
+- Website & free search: https://alertadata.com
+- Full data catalog: https://alertadata.com/catalog?ref=github
+- Telegram daily alerts channel: https://t.me/alertadata
+- Google Colab quickstart: https://colab.research.google.com/github/alertadata/alertadata-python/blob/main/examples/explorar_licitaciones.ipynb
+- Support: soporte@alertadata.com
+
+---
+
+## En español
+
+Cliente oficial en Python sin dependencias externas para **[Alertadata](https://alertadata.com)**: licitaciones públicas, licencias de obra, ofertas de empleo y registros mercantiles actualizados a diario.
+
+- **Abre el cuaderno interactivo en un clic en Google Colab:** [Explorar licitaciones públicas](https://colab.research.google.com/github/alertadata/alertadata-python/blob/main/examples/explorar_licitaciones.ipynb)
+- **Instalación desde PyPI:** `pip install alertadata`
+- **Instalación directa desde GitHub:** `pip install git+https://github.com/alertadata/alertadata-python.git`
+
+### Ejemplo rápido
+
+```python
+import alertadata
+
+resumen = alertadata.summary()
+registros = alertadata.fetch_records(kind="tender", min_amount=1000, limit=25)
+print(alertadata.countries(registros))
+print(alertadata.sectors(registros))
+alertadata.export_csv(registros, "licitaciones.csv")
+```
+
+- Web y buscador gratuito: https://alertadata.com
+- Canal de avisos en Telegram: https://t.me/alertadata
+- Soporte: soporte@alertadata.com · Licencia MIT.

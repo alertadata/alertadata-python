@@ -4,19 +4,41 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "alertadata"
-version = "0.1.0"
-description = "Tiny, dependency-free client for Alertadata public tenders, building permits, jobs and company data."
+version = "0.2.0"
+description = "Official zero-dependency Python client for Alertadata public tenders, building permits, jobs and company data."
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "Alertadata", email = "soporte@alertadata.com"}]
-requires-python = ">=3.8"
-keywords = ["public tenders", "procurement", "building permits", "open data", "jobs", "company registry"]
-classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Operating System :: OS Independent", "Topic :: Scientific/Engineering :: Information Analysis"]
+requires-python = ">=3.9"
+keywords = [
+  "public tenders",
+  "procurement",
+  "building permits",
+  "open data",
+  "datasets",
+  "alertadata",
+  "colab",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
 
 [project.urls]
-Homepage = "https://alertadata.com/?ref=pypi"
+Homepage = "https://alertadata.com"
 Catalog = "https://alertadata.com/catalog?ref=pypi"
 Source = "https://github.com/alertadata/alertadata-python"
+Telegram = "https://t.me/alertadata"
 
 [project.scripts]
 alertadata = "alertadata.cli:main"
