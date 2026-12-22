@@ -91,3 +91,8 @@ alertadata.export_csv(registros, "licitaciones.csv")
 - Web y buscador gratuito: https://alertadata.com/?ref=github
 - Canal de avisos en Telegram: https://t.me/alertadata
 - Soporte: soporte@alertadata.com · Licencia MIT.
+
+
+## Cross-Vertical Corporate Intelligence Recipes
+
+See [cross-vertical-cases.md](cross-vertical-cases.md) (or the [live interactive page](https://alertadata.com/cases?ref=github_casos)) for 3 copy-paste SQL & Python examples verified on official records: UK Companies House x The Gazette insolvencies, France INSEE Sirene x Sitadel2 building permits, and EU/UK/OFAC sanctions.
