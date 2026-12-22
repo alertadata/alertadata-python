@@ -4,7 +4,10 @@
 [![PyPI version](https://img.shields.io/pypi/v/alertadata.svg)](https://pypi.org/project/alertadata/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Official zero-dependency Python client for **[Alertadata](https://alertadata.com)** — daily-refreshed public tenders, building permits, job postings, and company registries.
+> **Alertadata** — Direct-from-source public tenders, employer job postings, building permits, company records & official economic calendar: **53 unique products** (**44** live APIs on Apify · **31** daily CSV/JSON packages on Gumroad · **1,575,507** daily indexed records).
+> **[Website](https://alertadata.com/?ref=github)** · **[Datasets](https://alertadata.com/datasets?ref=github)** · **[AI Agents & MCP](https://alertadata.com/agents?ref=github)** · Support: `soporte@alertadata.com`
+
+Official zero-dependency Python client for **[Alertadata](https://alertadata.com/?ref=github)** — daily-refreshed public tenders, building permits, job postings, and company registries.
 
 - **Zero external dependencies**: pure Python standard library (`urllib`, `csv`, `json`, `dataclasses`), compatible with Python 3.9+.
 - **Clean data**: empty fields and placeholder values are stripped automatically.
@@ -57,7 +60,7 @@ alertadata sample --kind tender --country Spain --limit 10 --csv out.csv
 
 ## Links
 
-- Website & free search: https://alertadata.com
+- Website & free search: https://alertadata.com/?ref=github
 - Full data catalog: https://alertadata.com/catalog?ref=github
 - Telegram daily alerts channel: https://t.me/alertadata
 - Google Colab quickstart: https://colab.research.google.com/github/alertadata/alertadata-python/blob/main/examples/explorar_licitaciones.ipynb
@@ -67,7 +70,7 @@ alertadata sample --kind tender --country Spain --limit 10 --csv out.csv
 
 ## En español
 
-Cliente oficial en Python sin dependencias externas para **[Alertadata](https://alertadata.com)**: licitaciones públicas, licencias de obra, ofertas de empleo y registros mercantiles actualizados a diario.
+Cliente oficial en Python sin dependencias externas para **[Alertadata](https://alertadata.com/?ref=github)**: licitaciones públicas, licencias de obra, ofertas de empleo y registros mercantiles actualizados a diario.
 
 - **Abre el cuaderno interactivo en un clic en Google Colab:** [Explorar licitaciones públicas](https://colab.research.google.com/github/alertadata/alertadata-python/blob/main/examples/explorar_licitaciones.ipynb)
 - **Instalación desde PyPI:** `pip install alertadata`
@@ -85,6 +88,6 @@ print(alertadata.sectors(registros))
 alertadata.export_csv(registros, "licitaciones.csv")
 ```
 
-- Web y buscador gratuito: https://alertadata.com
+- Web y buscador gratuito: https://alertadata.com/?ref=github
 - Canal de avisos en Telegram: https://t.me/alertadata
 - Soporte: soporte@alertadata.com · Licencia MIT.
