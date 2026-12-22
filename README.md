@@ -68,6 +68,10 @@ alertadata sample --kind tender --country Spain --limit 10 --csv out.csv
 
 ---
 
+## Feedback
+
+Found the package useful? A star on GitHub or a short issue on what you use it for helps other analysts find it. If you need an extra field, country or source, let us know at soporte@alertadata.com.
+
 ## En español
 
 Cliente oficial en Python sin dependencias externas para **[Alertadata](https://alertadata.com/?ref=github)**: licitaciones públicas, licencias de obra, ofertas de empleo y registros mercantiles actualizados a diario.
