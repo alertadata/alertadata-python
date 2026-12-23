@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 > **Alertadata** — Direct-from-source public tenders, employer job postings, building permits, company records & official economic calendar: **53 unique products** (**44** live APIs on Apify · **31** daily CSV/JSON packages on Gumroad · **1,575,507** daily indexed records).
-> **[Website](https://alertadata.com/?ref=github)** · **[Datasets](https://alertadata.com/datasets?ref=github)** · **[AI Agents & MCP](https://alertadata.com/agents?ref=github)** · Support: `soporte@alertadata.com`
+> **[Website](https://alertadata.com/?ref=github)** · **[Catalog](https://alertadata.com/catalog)** · **[Free Samples](https://alertadata.com/samples)** · **[Datasets](https://alertadata.com/datasets?ref=github)** · **[AI Agents & MCP](https://alertadata.com/agents?ref=github)** · Support: `soporte@alertadata.com`
 
 Official zero-dependency Python client for **[Alertadata](https://alertadata.com/?ref=github)** — daily-refreshed public tenders, building permits, job postings, and company registries.
 
@@ -93,6 +93,7 @@ alertadata.export_csv(registros, "licitaciones.csv")
 ```
 
 - Web y buscador gratuito: https://alertadata.com/?ref=github
+- Catálogo completo: https://alertadata.com/catalog · Muestras gratuitas: https://alertadata.com/samples
 - Canal de avisos en Telegram: https://t.me/alertadata
 - Soporte: soporte@alertadata.com · Licencia MIT.
 
