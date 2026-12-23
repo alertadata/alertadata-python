@@ -4,8 +4,29 @@
 [![PyPI version](https://img.shields.io/pypi/v/alertadata.svg)](https://pypi.org/project/alertadata/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-> **Alertadata** — Direct-from-source public tenders, employer job postings, building permits, company records & official economic calendar: **53 unique products** (**44** live APIs on Apify · **31** daily CSV/JSON packages on Gumroad · **1,575,507** daily indexed records).
-> **[Website](https://alertadata.com/?ref=github)** · **[Catalog](https://alertadata.com/catalog)** · **[Free Samples](https://alertadata.com/samples)** · **[Datasets](https://alertadata.com/datasets?ref=github)** · **[AI Agents & MCP](https://alertadata.com/agents?ref=github)** · Support: `soporte@alertadata.com`
+<!-- alertadata-conversion-start -->
+> **Explore & Download Full Daily Data on Alertadata**
+> - **Interactive live explorer:** [Search public tenders, grants & new companies in your browser](https://alertadata.com/explorer/?ref=github)
+> - **Free updated samples:** [Download fresh CSV/JSON samples](https://alertadata.com/samples?ref=github)
+> - **Full catalog (53 unique products):** [44 live APIs & 31 daily CSV/JSON packs](https://alertadata.com/catalog?ref=github) · [AI Agents & MCP](https://alertadata.com/agents?ref=github)
+> - **Launch offer:** **50% off** with code `LAUNCH50` until 16 March 2027 on standard Gumroad full data packs (excludes Apify API plans and the $9.90 Spain & Portugal starter pack).
+<!-- alertadata-conversion-end -->
+
+<!-- alertadata-quickstart-start -->
+### 10-line quickstart (live sample -> clean CSV)
+```python
+import alertadata
+
+# 1. Pull fresh public tenders & building permits (zero empty fields)
+stats = alertadata.summary()
+rows = alertadata.sample(country="Spain", kind="tender", limit=25)
+print(f"Fetched {len(rows)} tenders | live explorer: https://alertadata.com/explorer/?ref=github")
+
+# 2. Save clean CSV locally
+alertadata.to_csv(rows, "alertadata_tenders.csv")
+# Full daily catalog (53 unique products): https://alertadata.com/catalog?ref=github
+```
+<!-- alertadata-quickstart-end -->
 
 Official zero-dependency Python client for **[Alertadata](https://alertadata.com/?ref=github)** — daily-refreshed public tenders, building permits, job postings, and company registries.
 
